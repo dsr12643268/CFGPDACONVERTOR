@@ -1,0 +1,7 @@
+{
+  "name": "2024ucm2598-cfg-pda",
+  "framework": "nextjs",
+  "buildCommand": "next build",
+  "devCommand": "next dev",
+  "installCommand": "npm install"
+}
